@@ -25,7 +25,7 @@ mockk = "1.14.13"
 # benchmark dependencies
 jmh = "1.37"
 jmh-gradle = "0.7.4"
-rocksdb = "11.8.1"
+rocksdb = "11.14.0"
 
 [libraries]
 caffeine = { module = "com.github.ben-manes.caffeine:caffeine", version.ref = "caffeine" }
