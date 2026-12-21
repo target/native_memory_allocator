@@ -4,7 +4,7 @@
 caffeine = "3.3.1"
 kotlin = "2.5.0"
 kotlin-logging = "8.0.7"
-micrometer-core = "1.18.0"
+micrometer-core = "1.18.1"
 objenesis = "3.6"
 
 # publishing dependencies
